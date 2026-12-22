@@ -1,6 +1,8 @@
-# resolveit-helpdesk# ResolveIT - Helpdesk Ticket System
+# ResolveIT - Helpdesk Ticket System
 
 A web application where employees raise tickets and track their status.
+
+![Dashboard](dashboard.png)
 
 ## Features
 - Raise a ticket with priority
